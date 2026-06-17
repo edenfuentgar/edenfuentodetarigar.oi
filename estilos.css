@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Fondo de la página */
+body{
+    display:flex;
+    min-height:100vh;
+    color:white;
+    background:#111;
+
+    background-image:url("corazon.gif");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+
+/* Menú lateral */
+.sidebar{
+    width:250px;
+    min-height:100vh;
+    background:black;
+    padding-top:20px;
+}
+
+
+.sidebar h2{
+    text-align:center;
+    color:#bb00ff;
+    text-shadow:0 0 10px #bb00ff;
+    margin-bottom:30px;
+}
+
+
+.sidebar a{
+    display:block;
+    padding:15px;
+    color:#bb00ff;
+    text-decoration:none;
+    font-size:18px;
+    text-shadow:0 0 8px #bb00ff;
+    transition:0.3s;
+}
+
+
+.sidebar a:hover{
+    background:#222;
+    padding-left:25px;
+}
+
+
+/* Área del contenido */
+.contenido{
+    flex:1;
+    padding:40px;
+}
+
+
+/* Imagen GIF de Sonic */
+.sonic{
+    position:fixed;
+    bottom:10px;
+    right:20px;
+    width:150px;
+    z-index:100;
+}
+
+<div class="contenido">
+
+    <!-- Aquí va todo el contenido de tu página -->
+
+</div>
+
+
+<img src="bonito.gif" class="sonic">
+
+
+</body>
+</html>
